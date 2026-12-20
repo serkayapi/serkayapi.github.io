@@ -307,56 +307,38 @@ dialog {background:#0c1c29;border:1px solid #d3aa6b;color:white;}
 @media(max-width:600px){.serka-letters > span{-webkit-text-stroke:1.25px #10151a !important;}.serka-yapi{-webkit-text-stroke:1.15px #f6ce77 !important;}}
 
 
-/* Okunurluk ve urun kartlari | antrasit-altin tema korunur */
-.product-body {
- text-align:center;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:flex-start;
- padding:23px 18px 27px;
+/* Final SERKA YAPI: more visible city, readable products and mobile logo */
+body {
+ background-image:linear-gradient(180deg,rgba(5,12,18,.53) 0%,rgba(5,13,20,.56) 48%,rgba(4,10,17,.58) 100%),url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=88') !important;
 }
-.product h3 {
- color:#ffdf9a;
- font-size:clamp(19px,1.65vw,22px);
- font-weight:800;
- line-height:1.35;
- margin:0 0 10px;
- text-align:center;
- text-wrap:balance;
- text-shadow:0 2px 6px rgba(0,0,0,.45);
-}
-.product p {
- color:#f0f1f0;
- font-size:15px;
- line-height:1.7;
- text-align:center;
- max-width:33ch;
- margin:0 auto;
-}
-.product {background:rgba(16,23,29,.94);border-color:rgba(246,206,119,.38);}
-.section-head p {color:#f1e5d2;}
-.contact-item h3,.contact-panel h2 {color:#ffe2a6;}
-.contact-item p,.contact-item a,.contact-item .phone {color:#fff6e5;}
-.about-block p {color:#f4f2ed;}
-/* Mat-siyah YAPI'nin altin kenarlarini netlestir */
-.serka-yapi {
- -webkit-text-stroke:2.35px #ffd681 !important;
- text-shadow:0 2px 0 #b17c32,0 4px 9px rgba(0,0,0,.68) !important;
-}
-/* Kucuk ekranlarda koyu menude acik metin */
-@media(max-width:820px) {
+.catalog {background:linear-gradient(180deg,rgba(5,15,23,.05),rgba(4,11,18,.12)) !important;}
+.hero {background:transparent !important;}
+.section {background-color:transparent !important;}
+.product {background:rgba(13,24,34,.93) !important;border-color:rgba(241,199,126,.4) !important;}
+.product-body {text-align:center;display:flex;flex-direction:column;align-items:center;padding:23px 18px 27px;}
+.product h3 {color:#ffdf9a !important;font-size:clamp(19px,1.65vw,22px);font-weight:800;line-height:1.35;margin:0 0 10px;text-align:center;text-wrap:balance;text-shadow:0 2px 6px #0008;}
+.product p {color:#f1f2ed !important;font-size:15px;line-height:1.7;text-align:center;max-width:33ch;margin:0 auto;}
+.section-head p {color:#f5eee1 !important;text-shadow:0 2px 8px #000c;}
+.section-head h2 {text-shadow:0 3px 10px #000a;}
+.about-block,.contact-panel {background-color:rgba(9,24,34,.86) !important;}
+.about-block p,.contact-item p,.contact-item a,.contact-item .phone {color:#fbf5e8 !important;}
+.contact-panel h2,.contact-item h3 {color:#ffe2a6 !important;}
+.serka-yapi {-webkit-text-stroke:2px #ffd681 !important;}
+@media(max-width:820px){
  .nav,.nav.open {background:#141d25 !important;border-bottom:1px solid #cda76d !important;}
  .nav a:not(.button) {color:#fff4db !important;border-color:rgba(240,209,158,.22) !important;}
- .nav a:not(.button):hover {color:#ffe09e !important;}
  .menu-toggle {background:#17232e !important;color:#f6d292 !important;}
+ .serka-logo-line {font-family:Arial,'Segoe UI',sans-serif!important;font-style:normal!important;font-weight:900!important;letter-spacing:0!important;gap:.22em!important;font-size:clamp(27px,7.4vw,62px)!important;filter:none!important;}
+ .serka-letters {gap:.025em!important;}
+ .serka-letters > span {-webkit-text-stroke:.5px #12161a!important;text-shadow:1px 1px 0 #101418,0 3px 5px #0008!important;-webkit-text-fill-color:#efd087!important;}
+ .serka-yapi {-webkit-text-stroke:.8px #ffd681!important;text-shadow:1px 1px 0 #e6b65e,0 3px 6px #0008!important;-webkit-text-fill-color:#191d20!important;}
 }
 @media(max-width:600px){
+ body {background-attachment:scroll;background-size:auto 100%;background-position:center top;}
  .product-body {padding:20px 15px 24px;}
  .product h3 {font-size:21px;}
- .product p {font-size:15px;}
- .serka-yapi {-webkit-text-stroke:1.55px #ffd681 !important;}
 }
+
 </style>
 </head>
 <body>
