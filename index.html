@@ -224,7 +224,7 @@ dialog {background:#0c1c29;border:1px solid #d3aa6b;color:white;}
 .serka-yapi {color:#cbd2d4;text-shadow:0 2px 10px #fff2;}
 @keyframes serka-slide {0%,5% {opacity:0;transform:translateX(-45px)} 19%,77% {opacity:1;transform:translateX(0)} 94%,100% {opacity:0;transform:translateX(0)}}
 @media(max-width:900px) {.hero-inner {min-height:unset;padding-block:62px;}.section {padding-block:65px;}.nav {background:#0b1a25;}.nav a {color:#f5ecdb;}}
-@media(max-width:600px) {body {background-attachment:scroll;background-size:auto 100%;background-position:center top;}.section {padding-block:46px;}.hero-inner {padding-block:53px;}.product {border-radius:16px;}.hero-copy::before {font-size:10px;letter-spacing:.05em;}.serka-logo-line{font-size:clamp(25px,8.25vw,49px);}.logo-art.luxe-logo{min-height:150px;}}
+@media(max-width:600px) {body {background-attachment:scroll;background-size:cover;background-position:center center;}.section {padding-block:46px;}.hero-inner {padding-block:53px;}.product {border-radius:16px;}.hero-copy::before {font-size:10px;letter-spacing:.05em;}.serka-logo-line{font-size:clamp(25px,8.25vw,49px);}.logo-art.luxe-logo{min-height:150px;}}
 @media(prefers-reduced-motion:reduce) {.product,.button{transition:none;}.serka-letters>span{animation:none!important;opacity:1!important;transform:none!important;}}
 
 
@@ -334,11 +334,39 @@ body {
  .serka-yapi {-webkit-text-stroke:.8px #ffd681!important;text-shadow:1px 1px 0 #e6b65e,0 3px 6px #0008!important;-webkit-text-fill-color:#191d20!important;}
 }
 @media(max-width:600px){
- body {background-attachment:scroll;background-size:auto 100%;background-position:center top;}
+ body {background-attachment:scroll;background-size:cover;background-position:center center;}
  .product-body {padding:20px 15px 24px;}
  .product h3 {font-size:21px;}
 }
 
+
+/* Mobil şehir arka planı: fotoğraf, uzun sayfa yerine yalnızca ekran boyutuna göre ölçeklenir.
+   Mobil tarayıcıların background-attachment: fixed sorunlarını önlemek için ayrı sabit katman. */
+@media (max-width: 900px), (hover: none) and (pointer: coarse) {
+  html {
+    background-color: #09131c;
+  }
+  body {
+    position: relative;
+    isolation: isolate;
+    background-image: none !important;
+    background-color: #09131c;
+    background-attachment: scroll;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: #09131c;
+    background-image: linear-gradient(180deg, rgba(5,12,18,.53) 0%, rgba(5,13,20,.56) 48%, rgba(4,10,17,.58) 100%), url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2200&q=88");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+  }
+}
 </style>
 </head>
 <body>
